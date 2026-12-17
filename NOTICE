@@ -1,0 +1,37 @@
+FLiTo MLX Swift runtime
+Copyright (c) 2026 Ismael Alex Otero
+Licensed under the MIT License; see LICENSE.
+
+This repository is an independent Swift port of Apple's FLiTo / LiTo
+image-to-3D inference pipeline onto Apple's MLX Swift framework. It is not
+affiliated with or endorsed by Apple Inc., Microsoft, or Meta AI.
+
+Third-party software and models this package builds on:
+
+1. FLiTo / LiTo (Apple Inc.)
+   https://github.com/apple-aiml-research/ml-flito
+   https://huggingface.co/apple/FLiTo
+   Code license: Apple Sample Code License (LICENSES/FLiTo-Code.txt).
+   Model weights license: Apple Machine Learning Research Model License Agreement
+   (non-commercial scientific research only; LICENSES/FLiTo-Model.txt).
+
+2. TRELLIS SparseStructureDecoder (Microsoft Corporation)
+   https://github.com/microsoft/TRELLIS
+   https://huggingface.co/microsoft/TRELLIS-image-large
+   MIT License, Copyright (c) Microsoft Corporation (LICENSES/TRELLIS.txt).
+
+3. DINOv2 ViT-L/14+reg (Meta AI)
+   https://github.com/facebookresearch/dinov2
+   Apache 2.0 License.
+
+4. MLX and mlx-swift (Apple Inc.)
+   https://github.com/ml-explore/mlx
+   https://github.com/ml-explore/mlx-swift
+   MIT License, Copyright (c) 2023 Apple Inc.
+   Used as a Swift package dependency. Not vendored.
+
+Model weights:
+No pretrained weights are included in this repository. Use scripts/convert_weights.py
+to convert upstream checkpoints into safetensors files or bundles before calling
+FLiToModel.loadWeights(from:). Upstream FLiTo checkpoints are restricted to
+non-commercial research purposes under LICENSES/FLiTo-Model.txt.

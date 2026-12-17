@@ -1,0 +1,11 @@
+version: 1
+builder:
+  configs:
+    - platform: macos-spm
+      documentation_targets: [FLiToRuntime]
+    - platform: macos-xcodebuild
+      scheme: FLiTo-Package
+    - platform: ios
+      scheme: FLiTo-Package
+    - platform: visionos
+      scheme: FLiTo-Package

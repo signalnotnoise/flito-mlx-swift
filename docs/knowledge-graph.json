@@ -1,0 +1,382 @@
+{
+  "metadata": {
+    "repo": "flito-mlx-swift",
+    "branch": "main",
+    "verified_commit": "v0.1.0",
+    "verified_commit_note": "Release v0.1.0 verified via 25 macOS XCTests, 7 Python converter tests, 26 doc-graph nodes, generic iOS/visionOS FLiToRuntime builds, Metal API Validation smoke run, and real-weight flito_1step generation.",
+    "swift_tools_version": "6.3",
+    "mlx_swift_constraint": "0.33.1..<0.34.0",
+    "content_hash_note": "content_hashes are SHA-256 of markdown line-range citations, joined by newlines with a trailing newline. Swift symbol citations and knowledge-graph symbol nodes are not hashed."
+  },
+  "nodes": [
+    {
+      "id": "manifest",
+      "kind": "file",
+      "file_path": "Package.swift",
+      "line_start": 1,
+      "line_end": 52,
+      "symbol": "Package.swift"
+    },
+    {
+      "id": "ci_workflow",
+      "kind": "file",
+      "file_path": ".github/workflows/ci.yml",
+      "line_start": 1,
+      "line_end": 80,
+      "symbol": "ci.yml"
+    },
+    {
+      "id": "run_tests_script",
+      "kind": "file",
+      "file_path": "run_tests.sh",
+      "line_start": 1,
+      "line_end": 45,
+      "symbol": "run_tests.sh"
+    },
+    {
+      "id": "convert_weights_script",
+      "kind": "file",
+      "file_path": "scripts/convert_weights.py",
+      "line_start": 1,
+      "line_end": 790,
+      "symbol": "convert_weights.py"
+    },
+    {
+      "id": "flito_configuration",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/FLiToConfiguration.swift",
+      "line_start": 23,
+      "line_end": 222,
+      "symbol": "FLiToConfiguration"
+    },
+    {
+      "id": "flito_variant",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/FLiToConfiguration.swift",
+      "line_start": 3,
+      "line_end": 21,
+      "symbol": "FLiToVariant"
+    },
+    {
+      "id": "flito_rms_norm",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/FLiToLayers.swift",
+      "line_start": 32,
+      "line_end": 69,
+      "symbol": "FLiToRMSNorm"
+    },
+    {
+      "id": "fourier_embed",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/FLiToLayers.swift",
+      "line_start": 125,
+      "line_end": 197,
+      "symbol": "FourierEmbed"
+    },
+    {
+      "id": "sinusoidal_embedder",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/FLiToLayers.swift",
+      "line_start": 199,
+      "line_end": 249,
+      "symbol": "SinusoidalEmbedder"
+    },
+    {
+      "id": "image_processor",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/FLiToImageProcessor.swift",
+      "line_start": 22,
+      "line_end": 195,
+      "symbol": "FLiToImageProcessor"
+    },
+    {
+      "id": "spatial_dinov2",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/SpatialDINOv2.swift",
+      "line_start": 223,
+      "line_end": 539,
+      "symbol": "SpatialDINOv2"
+    },
+    {
+      "id": "diffusion_transformer",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/DiffusionTransformer.swift",
+      "line_start": 181,
+      "line_end": 331,
+      "symbol": "DiffusionTransformer"
+    },
+    {
+      "id": "dit_imf",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/MultiHeadFullSelfDiT.swift",
+      "line_start": 163,
+      "line_end": 391,
+      "symbol": "MultiHeadFullSelfDiffusionTransformer"
+    },
+    {
+      "id": "flito_sampler",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/ODESolvers.swift",
+      "line_start": 23,
+      "line_end": 187,
+      "symbol": "FLiToSampler"
+    },
+    {
+      "id": "ss_latent_decoder",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/VoxelDecoder.swift",
+      "line_start": 257,
+      "line_end": 307,
+      "symbol": "SSLatentDecoder"
+    },
+    {
+      "id": "sparse_structure_decoder",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/SparseStructureDecoder.swift",
+      "line_start": 142,
+      "line_end": 279,
+      "symbol": "SparseStructureDecoder"
+    },
+    {
+      "id": "voxel_partition",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/GaussianDecoder.swift",
+      "line_start": 104,
+      "line_end": 238,
+      "symbol": "VoxelPartition"
+    },
+    {
+      "id": "gaussian_decoder_xv",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/GaussianDecoder.swift",
+      "line_start": 667,
+      "line_end": 928,
+      "symbol": "GaussianDecoderXv"
+    },
+    {
+      "id": "gaussian_export",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/GaussianExport.swift",
+      "line_start": 4,
+      "line_end": 157,
+      "symbol": "GaussianExport"
+    },
+    {
+      "id": "flito_model",
+      "kind": "type",
+      "file_path": "Sources/FLiToRuntime/FLiToModel.swift",
+      "line_start": 7,
+      "line_end": 340,
+      "symbol": "FLiToModel"
+    },
+    {
+      "id": "flito_cli",
+      "kind": "func",
+      "file_path": "Sources/FLiToCLI/main.swift",
+      "line_start": 315,
+      "line_end": 343,
+      "symbol": "mainEntry"
+    },
+    {
+      "id": "layers_tests",
+      "kind": "type",
+      "file_path": "Tests/FLiToRuntimeTests/FLiToLayersTests.swift",
+      "line_start": 7,
+      "line_end": 189,
+      "symbol": "FLiToLayersTests"
+    },
+    {
+      "id": "models_tests",
+      "kind": "type",
+      "file_path": "Tests/FLiToRuntimeTests/FLiToModelsTests.swift",
+      "line_start": 7,
+      "line_end": 327,
+      "symbol": "FLiToModelsTests"
+    },
+    {
+      "id": "gpu_tests",
+      "kind": "type",
+      "file_path": "Tests/FLiToRuntimeTests/FLiToGPUValidationTests.swift",
+      "line_start": 6,
+      "line_end": 53,
+      "symbol": "FLiToGPUValidationTests"
+    },
+    {
+      "id": "integration_contract_tests",
+      "kind": "type",
+      "file_path": "Tests/FLiToRuntimeTests/FLiToIntegrationContractTests.swift",
+      "line_start": 25,
+      "line_end": 345,
+      "symbol": "FLiToIntegrationContractTests"
+    },
+    {
+      "id": "cli_exit_tests",
+      "kind": "type",
+      "file_path": "Tests/FLiToRuntimeTests/FLiToCLIExitTests.swift",
+      "line_start": 6,
+      "line_end": 112,
+      "symbol": "FLiToCLIExitTests"
+    }
+  ],
+  "edges": [
+    {
+      "from": "flito_cli",
+      "to": "flito_model",
+      "kind": "invokes"
+    },
+    {
+      "from": "flito_cli",
+      "to": "gaussian_export",
+      "kind": "writes_ply_via"
+    },
+    {
+      "from": "flito_model",
+      "to": "flito_configuration",
+      "kind": "configured_by"
+    },
+    {
+      "from": "flito_model",
+      "to": "image_processor",
+      "kind": "preprocesses_with"
+    },
+    {
+      "from": "flito_model",
+      "to": "spatial_dinov2",
+      "kind": "conditions_with"
+    },
+    {
+      "from": "flito_model",
+      "to": "dit_imf",
+      "kind": "samples_with"
+    },
+    {
+      "from": "flito_model",
+      "to": "diffusion_transformer",
+      "kind": "samples_with"
+    },
+    {
+      "from": "flito_model",
+      "to": "flito_sampler",
+      "kind": "integrates_via"
+    },
+    {
+      "from": "flito_model",
+      "to": "ss_latent_decoder",
+      "kind": "decodes_voxel_latents_via"
+    },
+    {
+      "from": "flito_model",
+      "to": "sparse_structure_decoder",
+      "kind": "extracts_occupancy_via"
+    },
+    {
+      "from": "flito_model",
+      "to": "gaussian_decoder_xv",
+      "kind": "decodes_gaussians_via"
+    },
+    {
+      "from": "gaussian_decoder_xv",
+      "to": "voxel_partition",
+      "kind": "partitions_cells_with"
+    },
+    {
+      "from": "convert_weights_script",
+      "to": "flito_model",
+      "kind": "produces_bundles_for"
+    },
+    {
+      "from": "models_tests",
+      "to": "flito_model",
+      "kind": "verifies"
+    },
+    {
+      "from": "gpu_tests",
+      "to": "flito_model",
+      "kind": "verifies_end_to_end"
+    },
+    {
+      "from": "cli_exit_tests",
+      "to": "flito_cli",
+      "kind": "verifies_subprocess"
+    }
+  ],
+  "location_index": {
+    "package_manifest": [
+      {
+        "file_path": "Package.swift",
+        "line_start": 1,
+        "line_end": 52
+      }
+    ],
+    "image_preprocessing": [
+      {
+        "file_path": "Sources/FLiToRuntime/FLiToImageProcessor.swift",
+        "line_start": 22,
+        "line_end": 195,
+        "symbol": "FLiToImageProcessor"
+      }
+    ],
+    "conditioning": [
+      {
+        "file_path": "Sources/FLiToRuntime/SpatialDINOv2.swift",
+        "line_start": 223,
+        "line_end": 539,
+        "symbol": "SpatialDINOv2"
+      }
+    ],
+    "flow_generators": [
+      {
+        "file_path": "Sources/FLiToRuntime/MultiHeadFullSelfDiT.swift",
+        "line_start": 163,
+        "line_end": 391,
+        "symbol": "MultiHeadFullSelfDiffusionTransformer"
+      },
+      {
+        "file_path": "Sources/FLiToRuntime/DiffusionTransformer.swift",
+        "line_start": 181,
+        "line_end": 331,
+        "symbol": "DiffusionTransformer"
+      },
+      {
+        "file_path": "Sources/FLiToRuntime/ODESolvers.swift",
+        "line_start": 23,
+        "line_end": 187,
+        "symbol": "FLiToSampler"
+      }
+    ],
+    "voxel_and_gaussian_decoders": [
+      {
+        "file_path": "Sources/FLiToRuntime/VoxelDecoder.swift",
+        "line_start": 257,
+        "line_end": 307,
+        "symbol": "SSLatentDecoder"
+      },
+      {
+        "file_path": "Sources/FLiToRuntime/SparseStructureDecoder.swift",
+        "line_start": 142,
+        "line_end": 279,
+        "symbol": "SparseStructureDecoder"
+      },
+      {
+        "file_path": "Sources/FLiToRuntime/GaussianDecoder.swift",
+        "line_start": 667,
+        "line_end": 928,
+        "symbol": "GaussianDecoderXv"
+      },
+      {
+        "file_path": "Sources/FLiToRuntime/GaussianExport.swift",
+        "line_start": 4,
+        "line_end": 157,
+        "symbol": "GaussianExport"
+      }
+    ]
+  },
+  "content_hashes": {
+    "run_tests.sh:1-45": "8ace7a32673299ee446d370d0db39fdbbce9cae05ac4114cb5b25f73a250eecb",
+    "Package.swift:1-52": "900b551e0c9cb219b2b9b47839cca2bfdf87acfcf82e67258b41c9cbec9455c4",
+    ".github/workflows/ci.yml:1-80": "dca986f99b9eded39c2e1a364020405ecee09c3bbceb8ab89f736cdeb83c28cf",
+    ".github/workflows/ci.yml:42-61": "88ca2db326c93384687251328da7eeb9ad320a1a416d6cfc8c758bc1b5eac9b0",
+    "Package.swift:8-12": "4d841b39b6d5d048ce48507d6606e8b17a5906e37d9c25de3010ea37212e9dab",
+    ".github/workflows/ci.yml:62-80": "4a070a7041a2136cce7f3f1f341b3acae7de82c472eb2c3e16690499a4ef342e"
+  }
+}

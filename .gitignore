@@ -1,0 +1,24 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+.derivedData/
+*.xcresult
+xcuserdata/
+Packages/
+.netrc
+__pycache__/
+*.pyc
+default.profraw
+.tool-versions
+Package.resolved
+getWeights.sh
+
+# Converted weights and parity dumps are not committed.
+*.safetensors
+flito_weights/
+parity/
+
+# Exported 3D outputs.
+*.ply
+*.spz
