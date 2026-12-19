@@ -47,6 +47,27 @@ xcodebuild build -scheme FLiToCLI -destination 'platform=macOS' -skipPackagePlug
 xcodebuild test -scheme FLiTo-Package -destination 'platform=macOS' -skipPackagePluginValidation -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=NO
 ```
 
+### Download the one-step research weights
+
+The [FLiTo MLX bundle](https://huggingface.co/signalNotNoise/flito-mlx) is an independent conversion of the one-step model. SwiftPM installs the runtime separately. The complete bundle takes about 5 GB and includes the image encoder and decoders.
+
+**Non-commercial scientific research and academic development only.** The [Apple model license](LICENSES/FLiTo-Model.txt) excludes product development and commercial use. The bundle includes the separate DINOv2 and TRELLIS licenses.
+
+With the Hugging Face CLI installed, run the following from the package checkout. The pinned revision contains the weights tested with FLiToRuntime 0.1.0.
+
+```bash
+hf download signalNotNoise/flito-mlx \
+  --revision dc4841fca79dfea4784e8bdd593f6136f004be81 \
+  --local-dir flito_weights/flito_1step_bundle
+(cd flito_weights/flito_1step_bundle && shasum -a 256 -c checksums.sha256)
+```
+
+Use the verified directory as the bundle URL in Swift or pass it to the CLI.
+
+```bash
+FLiToCLI --image input.png --weights flito_weights/flito_1step_bundle --precision bfloat16 --output out.ply
+```
+
 ### Convert Checkpoints
 
 Use `scripts/convert_weights.py` (pure Python + `numpy`, no PyTorch installation required for ZIP `.ckpt`/`.pth` or `.safetensors` inputs):
