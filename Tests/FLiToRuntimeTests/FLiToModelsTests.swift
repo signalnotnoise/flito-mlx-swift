@@ -73,12 +73,15 @@ final class FLiToModelsTests: XCTestCase {
 
         // Populate deterministic non-constant weights so LayerNorm / cross-attention differentiate cond vs uncond.
         let seeded = Dictionary(uniqueKeysWithValues: model.parameters().flattened().map { k, arr in
+            if k.hasSuffix(".bias") { return (k, MLXArray.zeros(arr.shape, dtype: arr.dtype)) }
             if k == "cond_embedder.y_embedding" {
                 let vals = (0..<arr.size).map { sinf(Float($0) * 0.23 + 0.4) }
                 return (k, MLXArray(vals, arr.shape))
             }
             if k.hasSuffix(".weight") || k == "scale_shift_table" || k.hasSuffix(".scale_shift_table") {
-                let vals = (0..<arr.size).map { sinf(Float($0) * 0.17 + 0.1) * 0.15 }
+                // Keep the synthetic guidance signal comfortably above the comparison tolerance.
+                let amplitude: Float = k == "final_layer.linear.weight" ? 0.45 : 0.15
+                let vals = (0..<arr.size).map { sinf(Float($0) * 0.17 + 0.1) * amplitude }
                 return (k, MLXArray(vals, arr.shape))
             }
             return (k, arr)

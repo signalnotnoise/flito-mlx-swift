@@ -4,7 +4,7 @@ import MLX
 /// Top-level runtime namespace and generation configuration types for `FLiToRuntime`.
 public enum FLiToRuntime {
     /// Semantic version of the `FLiToRuntime` Swift package.
-    public static let version = "0.1.0"
+    public static let version = "0.1.1"
 }
 
 /// Compute precision mode for generator transformer inference.

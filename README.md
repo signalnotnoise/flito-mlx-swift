@@ -11,10 +11,10 @@ Native Swift 6 + MLX implementation of **Apple FLiTo** (Fast High-Fidelity 3D Ge
 
 All model metadata and presets are defined in `Sources/FLiToRuntime/FLiToConfiguration.swift#FLiToVariant` and `Sources/FLiToRuntime/FLiToConfiguration.swift#FLiToConfiguration`.
 
-## Scope (v0.1.0)
+## Scope (v0.1.1)
 
 - **Included**: End-to-end single-image RGBA (`518x518`) -> `SpatialDINOv2` -> `MultiHeadFullSelfDiffusionTransformer` / `DiffusionTransformer` -> `SSLatentDecoder` -> TRELLIS `SparseStructureDecoder` (`64^3`) -> `GaussianDecoderXv` (`localized_voxel` & `global`) -> binary little-endian `.ply` export.
-- **Out of scope for v0.1.0**: Foreground segmentation (pass RGBA images or transparent background cutouts), training/distillation judges, SDF FlexiCubes mesh extraction, and PBR O-Voxel heads.
+- **Out of scope for v0.1.1**: Foreground segmentation (pass RGBA images or transparent background cutouts), training/distillation judges, SDF FlexiCubes mesh extraction, and PBR O-Voxel heads.
 
 ## Requirements
 
@@ -29,7 +29,7 @@ All model metadata and presets are defined in `Sources/FLiToRuntime/FLiToConfigu
 Add `flito-mlx-swift` to `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/signalnotnoise/flito-mlx-swift.git", from: "0.1.0")
+.package(url: "https://github.com/signalnotnoise/flito-mlx-swift.git", from: "0.1.1")
 ```
 
 Then add `.product(name: "FLiToRuntime", package: "flito-mlx-swift")` to your target dependencies.

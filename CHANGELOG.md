@@ -2,6 +2,15 @@
 
 All notable changes to `flito-mlx-swift` are documented in this file.
 
+## [0.1.1] - 2026-12-20
+
+### Documentation
+- Added a pinned download and SHA-256 verification instructions for the [one-step MLX research bundle](https://huggingface.co/signalNotNoise/flito-mlx), including licensing guidance and a bfloat16 CLI example.
+- Updated the reported version to 0.1.1. Inference behavior and public APIs are unchanged.
+
+### Tests
+- Fixed intermittent classifier-free guidance test failures by using deterministic biases and a stronger synthetic output projection. The original assertions remain in place.
+
 ## [0.1.0] - 2026-12-17
 
 ### Added
